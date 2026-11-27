@@ -16,7 +16,7 @@ For a more navigable experience, check out the [Wiki](../../wiki) section of thi
 - [Media Clients Wiki](https://mediaclients.wiki) - Comprehensive guides for optimal Plex settings
 - [Plex Support](https://support.plex.tv) - Official Plex documentation
 
-#🛑🛑 BELOW IS NOT USEFUL FOR USERS 🛑🛑
+# 🛑🛑 BELOW IS NOT USEFUL FOR USERS 🛑🛑
 If you aren't me (Zoe), the below information will mean next to nothing to you. I needed to put this somewhere for if I need to reference it in the future. If I'm reading this in the future, you can thank past me.
 
 ### Discord Messages
